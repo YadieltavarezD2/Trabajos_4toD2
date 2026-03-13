@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>clinexix | Panel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="stylesheet" href="/AdminLTE-3.2.0/dist/css/adminlte.min.css">
+  <link rel="stylesheet" href="/AdminLTE-3.2.0/plugins/fontawesome-free/css/all.min.css">
+ <link rel="stylesheet"  href="css.css">
+
+</head>
+<body class="hold-transition sidebar-mini">
+<div class="wrapper">
+
+  <!-- barra de navegacion -->
+<aside class="main-sidebar sidebar-dark-primary elevation-4" style="position: fixed; top: 0; bottom: 0; height: 100vh; overflow-y: auto; z-index: 1030;">
+  <a href="#" class="brand-link">
+    <span class="brand-text font-weight-light ml-2">Clinexix</span>
+  </a>
+  <div class="sidebar">
+    <nav class="mt-2">
+      <ul class="nav nav-pills nav-sidebar flex-column">
+        <li class="nav-item">
+          <a href="panel.html" class="nav-link active">
+            <i class="nav-icon fas fa-tachometer-alt"></i>
+            <p>Panel</p>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="http://127.0.0.1:5500/registrar_venta.html" class="nav-link">
+            <i class="nav-icon fas fa-shopping-cart"></i>
+            <p>Ventas</p>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="http://127.0.0.1:5500/inventario.html" class="nav-link">
+            <i class="nav-icon fas fa-boxes"></i>
+            <p>Inventario</p>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="http://127.0.0.1:5500/pedidos.html" class="nav-link">
+            <i class="nav-icon fas fa-truck"></i>
+            <p>Pedidos</p>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="http://127.0.0.1:5500/clientes.html?" class="nav-link">
+            <i class="nav-icon fas fa-users"></i>
+            <p>Clientes</p>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</aside>
+
+
+  <!-- contenido -->
+  <div class="content-wrapper p-4">
+
+    <h3>Resumen general</h3>
+
+    <!-- tarjetas de resumen -->
+    <div class="row mb-4">
+      <div class="col-md-4">
+        <div class="card-resumen">
+          <i class="fas fa-chart-line"></i>
+          <div>
+            <strong>Ventas</strong><br>
+            <span>$12,500</span><br>
+            <small>Total vendido este mes</small>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card-resumen">
+          <i class="fas fa-user-plus"></i>
+          <div>
+            <strong>Clientes</strong><br>
+            <span>320</span><br>
+            <small>Nuevos clientes</small>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card-resumen">
+          <i class="fas fa-file-invoice"></i>
+          <div>
+            <strong>Facturas</strong><br>
+            <span>210</span><br>
+            <small>Facturas generadas</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- grafico -->
+    <div class="card mb-4">
+      <div class="card-body">
+        <h5>Estadísticas de ventas</h5>
+        <canvas id="ventasChart"></canvas>
+      </div>
+    </div>
+
+    <!-- alertas de inventario -->
+    <div class="card">
+      <div class="card-body">
+        <h5>Alertas de inventario</h5>
+        <table class="table tabla-alertas">
+          <thead>
+            <tr>
+              <th>Producto</th>
+              <th>Stock</th>
+              <th>Vence</th>
+              <th>Prioridad</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><i class="fas fa-exclamation-triangle text-warning"></i> Paracetamol 500mg</td>
+              <td>8</td>
+              <td>12/07/2024</td>
+              <td>Prioridad alta</td>
+              <td><i class="fas fa-info-circle text-muted"></i></td>
+            </tr>
+            <tr>
+              <td><i class="fas fa-exclamation-triangle text-warning"></i> Ibuprofeno 200mg</td>
+              <td>5</td>
+              <td>20/07/2024</td>
+              <td>Prioridad alta</td>
+              <td><i class="fas fa-info-circle text-muted"></i></td>
+            </tr>
+            <tr>
+              <td><i class="fas fa-circle-exclamation text-danger"></i> Omeprazol 20mg</td>
+              <td>2</td>
+              <td>05/07/2024</td>
+              <td><strong class="text-danger">Crítico</strong></td>
+              <td><i class="fas fa-info-circle text-muted"></i></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- los codigos -->
+<script src="/AdminLTE-3.2.0/dist/js/adminlte.min.js"></script>
+<script src="/AdminLTE-3.2.0/plugins/chart.js/Chart.js"></script>
+
+<script src="codigo.js"></script>
+
+</body>
+</html>
+
+    
+</body>
+</html>

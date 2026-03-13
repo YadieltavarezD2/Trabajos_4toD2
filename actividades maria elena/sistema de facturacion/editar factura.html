@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>modificar</title>
+    <link rel="stylesheet" href="style4.css">
+</head>
+<body>
+        <div class="container">
+            <div class="sidebar">
+        <ul>
+            <li><a href="http://127.0.0.1:5500/sistema%20de%20facturacion/generar%20factura.html">generar factura</a></li>
+            <li><a href="http://127.0.0.1:5500/sistema%20de%20facturacion/gestion%20de%20inventario.html">gestion de inventario</a></li>
+            <li><a href="http://127.0.0.1:5500/sistema%20de%20facturacion/historial%20de%20ventas.html">historial de ventas</a></li>
+            <li><a href="http://127.0.0.1:5500/sistema%20de%20facturacion/editar%20factura.html">editar factura</a></li>
+            <li><a href="http://127.0.0.1:5500/sistema%20de%20facturacion/inicio.html">salir</a></li>
+        </ul>
+    </div>
+    <div class="main-content">
+        <h2>Editar Factura</h2>
+
+        <form>
+            <label for="factura_id">ID de Factura:</label>
+            <input type="text" id="factura_id" placeholder="ID de factura">
+
+            <label for="cliente">Cliente:</label>
+            <select id="cliente">
+                <option>Seleccionar Cliente</option>
+                <option>Juan Pérez</option>
+                <option>María López</option>
+            </select>
+
+            <label for="producto">Producto:</label>
+            <input type="text" id="producto" placeholder="Nombre del producto">
+
+            <label for="cantidad">Cantidad:</label>
+            <input type="number" id="cantidad" placeholder="Cantidad">
+
+            <button class="btn-primary">Editar Factura</button>
+        </form>
+    </div>
+</div>
+</body>
+</html>

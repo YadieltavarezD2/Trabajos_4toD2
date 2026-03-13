@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Historial de Ventas - Clinexis</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+  <link href="icons/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body>
+  <div class="d-flex">
+    <div class="bg-light p-3 sidebar">
+      <h5 class="fw-bold mb-4">Clinexis</h5>
+      <ul class="nav flex-column">
+          <a href="panel.html" class="nav-link text-dark">Panel</a>
+          <a href="ventas.html" class="nav-link active">Ventas</a>
+          <a href="inventario.html" class="nav-link text-dark">Inventario</a>
+          <a href="pedidos.html" class="nav-link text-dark">Pedidos</a>
+          <a href="clientes.html" class="mb-4 nav-link text-dark">Clientes</a>
+      </ul>
+      <div class="mt-auto">
+        <div class="d-flex align-items-center">
+          <img src="image.png" alt="Admin" class="rounded-circle me-2">
+          <div>
+            <div class="fw-semibold">Admin</div>
+            <small class="text-muted">Farmacia Central</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex-grow-1 p-4">
+
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item">Ventas</li>
+          <li class="breadcrumb-item active">Historial</li>
+        </ol>
+
+      <h3 class="mb-4">Historial de ventas</h3>
+
+      <ul class="nav nav-tabs mb-3">
+          <a class="nav-link active" href="#">Todas</a>
+          <a class="nav-link" href="#">Hoy</a>
+          <a class="nav-link" href="#">Semana</a>
+          <a class="nav-link" href="#">Mes</a>
+      </ul>
+
+      <div>
+        <h5 class="mb-3">Ventas recientes</h5>
+        <ul class="list-group mb-4">
+          <li class="list-group-item d-flex justify-content-between">
+            <div><strong>Factura #1023</strong> &nbsp; Juan Pérez</div>
+            <div>12/06/2024 &nbsp; $150.00 &nbsp;</div>
+          </li>
+          <li class="list-group-item d-flex justify-content-between">
+            <div><strong>Factura #1022</strong> &nbsp; María López</div>
+            <div>12/06/2024 &nbsp; $80.00 &nbsp;</div>
+          </li>
+          <li class="list-group-item d-flex justify-content-between">
+            <div><strong>Factura #1021</strong> &nbsp; Pedro Ruiz</div>
+            <div>11/06/2024 &nbsp; $45.00 &nbsp;</div>
+          </li>
+          <li class="list-group-item d-flex justify-content-between">
+            <div><strong>Factura #1020</strong> &nbsp; Ana Torres</div>
+            <div>11/06/2024 &nbsp; $120.00 &nbsp;</div>
+          </li>
+        </ul>
+        
+        <a href="registrar_venta.html" class="btn btn-primary">
+          Registrar nueva venta
+        </a>
+        
+      </div>
+    </div>
+  </div>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

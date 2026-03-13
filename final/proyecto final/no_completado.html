@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pedidos No Completados - Clinexis</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css.css" />
+  <link href="icons/bootstrap-icons.css" rel="stylesheet" />
+  <link rel="stylesheet" href="/AdminLTE-3.2.0/plugins/fontawesome-free/css/all.min.css">
+  <link rel="stylesheet" href="/AdminLTE-3.2.0/dist/css/adminlte.min.css">
+</head>
+
+<body>
+  <div class="d-flex">
+    <!-- Sidebar fija -->
+    <aside class="main-sidebar sidebar-dark-primary elevation-4" style="position: fixed; top: 0; bottom: 0; height: 100vh; overflow-y: auto; z-index: 1030;">
+      <a href="#" class="brand-link"><span class="brand-text font-weight-light ml-2">Clinexix</span></a>
+      <div class="sidebar">
+        <nav class="mt-2">
+          <ul class="nav nav-pills nav-sidebar flex-column">
+            <li class="nav-item"><a href="panel.html" class="nav-link"><i class="nav-icon fas fa-tachometer-alt"></i><p>Panel</p></a></li>
+            <li class="nav-item"><a href="registrar_venta.html" class="nav-link"><i class="nav-icon fas fa-shopping-cart"></i><p>Ventas</p></a></li>
+            <li class="nav-item"><a href="inventario.html" class="nav-link"><i class="nav-icon fas fa-boxes"></i><p>Inventario</p></a></li>
+            <li class="nav-item"><a href="pedidos.html" class="nav-link active"><i class="nav-icon fas fa-truck"></i><p>Pedidos</p></a></li>
+            <li class="nav-item"><a href="clientes.html" class="nav-link"><i class="nav-icon fas fa-users"></i><p>Clientes</p></a></li>
+          </ul>
+        </nav>
+      </div>
+    </aside>
+
+    <!-- Contenido principal -->
+    <div class="content-wrapper" style="margin-left: 250px;">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item">Pedidos</li>
+        <li class="breadcrumb-item active">No Completados</li>
+      </ol>
+
+      <h3 class="mb-4">Pedidos No Completados</h3>
+
+         <ul class="nav nav-tabs mb-3">
+        <a class="nav-link" href="pedidos.html">Todos</a>
+        <a class="nav-link" href="completados.html">Completados</a>
+        <a class="nav-link active" href="no_completado.html">No completados</a>
+      </ul>
+
+
+
+      <ul class="list-group mb-4">
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          <div>
+            <i class="bi bi-truck me-2"></i>
+            <strong>Pedido #1023</strong> - Proveedor: FarmaDistrib - Estado: <span class="text-warning">Pendiente</span>
+          </div>
+          <div>Total: $1,200 
+            <i class="bi bi-eye ms-3"></i>
+          </div>
+        </li>
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          <div>
+            <i class="bi bi-truck me-2"></i>
+            <strong>Pedido #1022</strong> - Proveedor: SaludPlus - Estado: <span class="text-info">En tránsito</span>
+          </div>
+          <div>Total: $850 
+            <i class="bi bi-eye ms-3"></i>
+          </div>
+        </li>
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          <div>
+            <i class="bi bi-truck me-2"></i>
+            <strong>Pedido #1020</strong> - Proveedor: FarmaDistrib - Estado: <span class="text-danger">Cancelado</span>
+          </div>
+          <div>Total: $500 
+            <i class="bi bi-eye ms-3"></i>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,301 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1, h2, h3 {
+    margin: 0;
+}
+
+
+header {
+    background-color: #f8c5a0;
+    padding: 20px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    font-size: 24px;
+    color: #6f4f28;
+}
+
+.nav-links {
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li {
+    display: inline;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #6f4f28;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #b5763b;
+}
+
+
+.inicio {
+    background-color: #ffecd1;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.inicio h2 {
+    font-size: 32px;
+    color: #6f4f28;
+}
+
+.inicio p {
+    font-size: 20px;
+    color: #6f4f28;
+}
+
+.productos {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.producto {
+    text-align: center;
+    width: 200px;
+    height: auto; max-width: 100%;
+    height: auto;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    background-color: #ddd;
+}
+
+.producto:hover
+{
+    transform:scale(1.1);
+}
+
+.producto img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+
+.menu {
+    background-color: #f8f1e5;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.menu h2 {
+    font-size: 28px;
+    color: #6f4f28;
+    margin-bottom: 20px;
+}
+
+.menu ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.menu li {
+    font-size: 20px;
+    color: #6f4f28;
+    margin-bottom: 10px;
+}
+
+
+.galeria {
+    background-color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.galeria h2
+{
+    font-size: 28px;
+    color: #6f4f28;
+    margin-bottom: 20px;
+}
+
+.imagenes 
+{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+
+
+.imagenes img {
+    max-width: 100%;
+    height: auto;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+.contacto {
+    background-color: #ffecd1;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.contacto form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.contacto label {
+    font-size: 18px;
+    color: #6f4f28;
+}
+
+.contacto input, .contacto textarea {
+    padding: 10px;
+    font-size: 16px;
+    width: 300px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.contacto button {
+    padding: 10px 20px;
+    background-color: #6f4f28;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.contacto button:hover {
+    background-color: #b5763b;
+}
+
+.buscar
+{
+    border-radius: 20px;
+    border-style: none;
+    height: 30px;
+    width: 300px;
+}
+
+.boton
+{
+    background-color: #ffface;
+    border-style: none;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.boton:hover
+{
+    background-color: #df6020;
+}
+
+.botonn
+{
+    background-color:#6f4f28;
+    border-style: none;
+    padding: 20px;
+    border-radius: 10px;
+    color: #f8f1e5;
+}
+
+
+.botonn:hover
+{
+    background-color: antiquewhite;
+    color: black;
+}
+
+.imagenes-inicio
+{
+    height: 190px;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .productos {
+        flex-direction: column;
+    }
+
+    .imagenes {
+        flex-direction: column;
+    }
+
+    .imagenes img {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .inicio h2 {
+        font-size: 24px;
+    }
+
+    .inicio p {
+        font-size: 16px;
+    }
+
+    .menu h2 {
+        font-size: 24px;
+    }
+
+    .menu li {
+        font-size: 16px;
+    }
+
+    .galeria h2 {
+        font-size: 24px;
+    }
+
+    .contacto h3 {
+        font-size: 20px;
+    }
+
+    footer p {
+        font-size: 14px;
+    }
+}
+
+.logo2
+{
+    border-radius: 20px;
+}
+
+.logo
+{
+    text-align: center;
+    color: #df6020;
+    background-color:#f8c5a0;
+}

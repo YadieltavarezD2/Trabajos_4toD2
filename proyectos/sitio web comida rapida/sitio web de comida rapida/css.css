@@ -1,0 +1,27 @@
+.card-img-top
+{
+height: 300px;  
+}
+
+.col-md-4 {
+  transition: transform 0.5s ease;
+}
+
+.col-md-4:hover {
+  transform: scale(1.1);
+}
+
+.img-comida
+{
+    width: 250px;
+    height: 175px;
+    border-radius: 20px;
+}
+
+.img-comida{
+  transition: transform 0.5s ease;
+}
+
+.img-comida:hover{
+  transform: scale(1.1);
+}

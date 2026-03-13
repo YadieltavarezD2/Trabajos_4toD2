@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>factura</title>
+    <link rel="stylesheet" href="style4.css">
+</head>
+<body>
+    <div class="container">
+
+        <div class="sidebar">
+            <ul>
+                <li><a href="http://127.0.0.1:5500/sistema%20de%20facturacion/generar%20factura.html">generar factura</a></li>
+                <li><a href="http://127.0.0.1:5500/sistema%20de%20facturacion/gestion%20de%20inventario.html">gestion de inventario</a></li>
+                <li><a href="http://127.0.0.1:5500/sistema%20de%20facturacion/historial%20de%20ventas.html">historial de ventas</a></li>
+                <li><a href="http://127.0.0.1:5500/sistema%20de%20facturacion/editar%20factura.html">editar factura</a></li>
+                <li><a href="http://127.0.0.1:5500/sistema%20de%20facturacion/index.html">salir</a></li>
+            </ul>
+    </div>
+
+       
+        <div class="main-content">
+            <h2>Sistema de Facturación</h2>
+
+            <form>
+                <label for="cliente">Cliente:</label>
+                <select id="cliente">
+                    <option>Seleccionar Cliente</option>
+                    <option>Juan Pérez</option>
+                    <option>María López</option>
+                </select>
+
+                <label for="producto">Producto:</label>
+                <input type="text" id="producto" placeholder="Nombre del producto">
+
+                <label for="cantidad">Cantidad:</label>
+                <input type="number" id="cantidad" placeholder="Cantidad">
+                <label for="tipo de pago y divisa">tipo de pago y divisa</label>
+                <div>
+                <select id="pago">
+                    <option>seleccionar tipo de pago</option>
+                    <option>efectivo</option>
+                    <option>tarjeta</option>
+                    <option>transferencia</option>
+                </select>
+
+                <select id="divisa">
+                <option>DOPS</option>
+                <option>USD</option>
+                <option>EUR</option>
+                </select>
+            </div>
+                <button class="btn-primary">Guardar Factura</button>
+            </form>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Cantidad</th>
+                        <th>Precio</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Blusa</td>
+                        <td>2</td>
+                        <td>$50.00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+
+</body>
+</html>

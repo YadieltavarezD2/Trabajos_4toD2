@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nuevo Pedido - Clinexis</title>
+
+  <link href="css/bootstrap.min.css" rel="stylesheet" />
+  <link href="icons/bootstrap-icons.css" rel="stylesheet" />
+  <link rel="stylesheet" href="/AdminLTE-3.2.0/plugins/fontawesome-free/css/all.min.css" />
+  <link rel="stylesheet" href="/AdminLTE-3.2.0/dist/css/adminlte.min.css" />
+  <link rel="stylesheet" href="/css.css" />
+
+ 
+</head>
+
+<body>
+  <div class="d-flex">
+    <!-- Sidebar fija -->
+    <aside class="main-sidebar sidebar-dark-primary elevation-4" style="position: fixed; top: 0; bottom: 0; height: 100vh; overflow-y: auto; z-index: 1030;">
+      <a href="#" class="brand-link">
+        <span class="brand-text font-weight-light ml-2">Clinexis</span>
+      </a>
+      <div class="sidebar">
+        <nav class="mt-2">
+          <ul class="nav nav-pills nav-sidebar flex-column">
+            <li class="nav-item">
+              <a href="panel.html" class="nav-link">
+                <i class="nav-icon fas fa-tachometer-alt"></i>
+                <p>Panel</p>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="registrar_venta.html" class="nav-link">
+                <i class="nav-icon fas fa-shopping-cart"></i>
+                <p>Ventas</p>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="inventario.html" class="nav-link">
+                <i class="nav-icon fas fa-boxes"></i>
+                <p>Inventario</p>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="pedidos.html" class="nav-link active">
+                <i class="nav-icon fas fa-truck"></i>
+                <p>Pedidos</p>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="clientes.html" class="nav-link">
+                <i class="nav-icon fas fa-users"></i>
+                <p>Clientes</p>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </aside>
+
+    <!-- Contenido principal -->
+    <div class="content-wrapper" style="margin-left: 250px; padding: 20px; width: 100%;">
+      <div class="content-container">
+        <ol class="breadcrumb d-flex justify-content-between align-items-center">
+          <div>
+            <li class="breadcrumb-item"><a href="pedidos.html">Pedidos</a></li>
+            <li class="breadcrumb-item active">Nuevo pedido</li>
+          </div>
+
+          <!-- Botón Volver (enlace) -->
+          <a href="pedidos.html" class="btn btn-secondary btn-sm">
+            <i class="fas fa-arrow-left me-1"></i> Volver
+          </a>
+        </ol>
+
+        <h3 class="mb-4">Nuevo pedido</h3>
+
+        <!-- Formulario para ingresar producto y cantidad -->
+        <form id="formPedido" class="mb-4">
+          <div class="row g-3 align-items-center">
+            <div class="col-md-6">
+              <label for="producto" class="form-label">Nombre del producto</label>
+              <input type="text" id="producto" class="form-control" placeholder="Ejemplo: Paracetamol" />
+            </div>
+            <div class="col-md-3">
+              <label for="cantidad" class="form-label">Cantidad solicitada</label>
+              <input type="number" id="cantidad" class="form-control" min="1" placeholder="Ejemplo: 10" />
+            </div>
+            <div class="col-md-3 d-flex align-items-end">
+              <button type="submit" class="btn btn-success w-100">Agregar producto</button>
+            </div>
+          </div>
+        </form>
+
+        <!-- Tabla de productos agregados -->
+        <h5>Productos agregados</h5>
+        <table class="table table-bordered table-striped">
+          <thead class="table-light">
+            <tr>
+              <th style="width: 5%;">#</th>
+              <th style="width: 60%;">Nombre del producto</th>
+              <th style="width: 20%;">Cantidad solicitada</th>
+              <th style="width: 15%;">Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="tablaProductos">
+            <tr><td>1</td><td>Paracetamol</td><td>10</td><td>Eliminar</td></tr>
+            <tr><td>2</td><td>Ibuprofeno</td><td>5</td><td>Eliminar</td></tr>
+            <tr><td>3</td><td>Amoxicilina</td><td>8</td><td>Eliminar</td></tr>
+            <tr><td>4</td><td>Metformina</td><td>12</td><td>Eliminar</td></tr>
+          </tbody>
+        </table>
+
+        <!-- Botón Realizar pedido -->
+        <form>
+          <div class="mt-4">
+            <button type="submit" id="btnRealizarPedido" class="btn btn-primary btn-lg">Realizar pedido</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

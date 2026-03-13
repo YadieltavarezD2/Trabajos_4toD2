@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Historial de Ventas | Clinexix</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <!-- AdminLTE y CSS externo -->
+  <link rel="stylesheet" href="/AdminLTE-3.2.0/plugins/fontawesome-free/css/all.min.css">
+  <link rel="stylesheet" href="/AdminLTE-3.2.0/dist/css/adminlte.min.css">
+  <link rel="stylesheet" href="/css.css">
+</head>
+<body class="hold-transition sidebar-mini">
+<div class="wrapper">
+
+  <!-- la barra de navegacion weee -->
+  <aside class="main-sidebar sidebar-dark-primary elevation-4" style="position: fixed; top: 0; bottom: 0; height: 100vh; overflow-y: auto; z-index: 1030;">
+    <a href="#" class="brand-link">
+      <span class="brand-text font-weight-light ml-2">Clinexix</span>
+    </a>
+    <div class="sidebar">
+      <nav class="mt-2">
+        <ul class="nav nav-pills nav-sidebar flex-column">
+          <li class="nav-item">
+            <a href="panel.html" class="nav-link">
+              <i class="nav-icon fas fa-tachometer-alt"></i><p>Panel</p>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="registrar_venta.html" class="nav-link active">
+              <i class="nav-icon fas fa-shopping-cart"></i><p>Ventas</p>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="inventario.html" class="nav-link">
+              <i class="nav-icon fas fa-boxes"></i><p>Inventario</p>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="pedidos.html" class="nav-link">
+              <i class="nav-icon fas fa-truck"></i><p>Pedidos</p>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="clientes.html" class="nav-link">
+              <i class="nav-icon fas fa-users"></i><p>Clientes</p>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </aside>
+
+  <!-- Contenido -->
+  <!-- Contenido -->
+<div class="content-wrapper p-4" style="margin-left: 250px;">
+  <section class="content">
+    <div class="container-fluid">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <h3>Historial de Ventas</h3>
+        <form action="registrar_venta.html" method="get">
+          <button type="submit" class="btn btn-primary">
+            <i class="fas fa-arrow-left mr-1"></i> Volver
+          </button>
+        </form>
+      </div>
+
+      <!-- Tabla de historial -->
+      <div class="card">
+        <div class="card-body">
+          <table class="table table-bordered table-hover">
+            <thead class="thead-dark">
+              <tr>
+                <th>#</th>
+                <th>Cliente</th>
+                <th>Fecha</th>
+                <th>Total</th>
+                <th>Acciones</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>001</td>
+                <td>Juan Pérez</td>
+                <td>2025-05-27</td>
+                <td>$405</td>
+                <td>
+                  <form style="display:inline-block;">
+                    <button type="submit" class="btn btn-sm btn-info">
+                      <i class="fas fa-eye"></i>
+                    </button>
+                  </form>
+                  <form style="display:inline-block;">
+                    <button type="submit" class="btn btn-sm btn-danger">
+                      <i class="fas fa-trash"></i>
+                    </button>
+                  </form>
+                </td>
+              </tr>
+              <tr>
+                <td>002</td>
+                <td>María López</td>
+                <td>2025-05-26</td>
+                <td>$220</td>
+                <td>
+                  <form style="display:inline-block;">
+                    <button type="submit" class="btn btn-sm btn-info">
+                      <i class="fas fa-eye"></i>
+                    </button>
+                  </form>
+                  <form style="display:inline-block;">
+                    <button type="submit" class="btn btn-sm btn-danger">
+                      <i class="fas fa-trash"></i>
+                    </button>
+                  </form>
+                </td>
+              </tr>
+              <!-- Más filas aquí -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</div>
+
+
+</div>
+
+<!-- Scripts -->
+<script src="/AdminLTE-3.2.0/plugins/jquery/jquery.min.js"></script>
+<script src="/AdminLTE-3.2.0/plugins/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/AdminLTE-3.2.0/dist/js/adminlte.min.js"></script>
+</body>
+</html>

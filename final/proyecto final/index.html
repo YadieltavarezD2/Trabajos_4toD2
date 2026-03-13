@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clinexis - Inicio de Sesión</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="inde.css">
+</head>
+<body>
+  <div class="login-page">
+    <div class="login-box">
+      <div class="brand">Clinexis</div>
+      <h2 class="text-center text-primary login-title mb-4">Iniciar Sesión</h2>
+      <form class="needs-validation" novalidate id="loginForm">
+        <div class="mb-4">
+          <label for="nombre" class="form-label">Rol</label>
+          <input type="text" class="form-control" id="rol" placeholder="Ingrese su rol" required />
+          <div class="invalid-feedback">Este campo es obligatorio.</div>
+        </div>
+        <div class="mb-4">
+          <label for="password" class="form-label">Contraseña</label>
+          <input type="password" class="form-control" id="password" placeholder="Ingrese su contraseña" required />
+          <div class="invalid-feedback">Este campo es obligatorio.</div>
+        </div>
+        <div class="d-grid">
+          <button type="submit" class="btn btn-primary">Ingresar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    // valida
+    document.getElementById("loginForm").addEventListener("submit", function (event) {
+      event.preventDefault();
+      event.stopPropagation();
+
+      const form = this;
+      if (form.checkValidity()) {
+        // redirige
+        window.location.href = "panel.html";
+      }
+
+      form.classList.add("was-validated");
+    });
+  </script>
+</body>
+</html>

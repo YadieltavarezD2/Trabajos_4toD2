@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ventas | Clinexix</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- AdminLTE y CSS externo -->
+  <link rel="stylesheet" href="/AdminLTE-3.2.0/plugins/fontawesome-free/css/all.min.css">
+  <link rel="stylesheet" href="/AdminLTE-3.2.0/dist/css/adminlte.min.css">
+  <link rel="stylesheet" href="/css.css">
+</head>
+<body class="hold-transition sidebar-mini">
+<div class="wrapper">
+
+  <!-- Sidebar -->
+  <aside class="main-sidebar sidebar-dark-primary elevation-4" style="position: fixed; top: 0; bottom: 0; height: 100vh; overflow-y: auto; z-index: 1030;">
+    <a href="#" class="brand-link">
+      <span class="brand-text font-weight-light ml-2">Clinexix</span>
+    </a>
+    <div class="sidebar">
+      <nav class="mt-2">
+        <ul class="nav nav-pills nav-sidebar flex-column">
+          <li class="nav-item">
+            <a href="panel.html" class="nav-link">
+              <i class="nav-icon fas fa-tachometer-alt"></i><p>Panel</p>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="registrar_venta.html" class="nav-link active">
+              <i class="nav-icon fas fa-shopping-cart"></i><p>Ventas</p>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="inventario.html" class="nav-link">
+              <i class="nav-icon fas fa-boxes"></i><p>Inventario</p>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="pedidos.html" class="nav-link">
+              <i class="nav-icon fas fa-truck"></i><p>Pedidos</p>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="clientes.html" class="nav-link">
+              <i class="nav-icon fas fa-users"></i><p>Clientes</p>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </aside>
+
+  <!-- Contenido -->
+  <div class="content-wrapper p-4" style="margin-left: 250px;">
+    <section class="content">
+      <div class="container-fluid">
+        <h3 class="mb-4">Registrar nueva venta</h3>
+
+        <div class="d-flex justify-content-end mb-3">
+  <a href="historial.html" class="btn btn-outline-secondary">
+    <i class="fas fa-file-invoice mr-1"></i> Historial de facturas
+  </a>
+</div>
+
+
+        <form id="formVenta">
+          <div class="row">
+            <div class="col-md-6 mb-3">
+              <label>Nombre</label>
+              <div class="input-group">
+                <div class="input-group-prepend"><span class="input-group-text"><i class="fas fa-user"></i></span></div>
+                <input type="text" class="form-control" placeholder="Ingrese nombre del cliente" required>
+              </div>
+            </div>
+            <div class="col-md-6 mb-3">
+              <label>Teléfono</label>
+              <div class="input-group">
+                <div class="input-group-prepend"><span class="input-group-text"><i class="fas fa-phone"></i></span></div>
+                <input type="text" class="form-control" placeholder="Ingrese teléfono">
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4">
+            <label>Buscar producto</label>
+            <div class="input-group mb-3">
+              <input type="text" class="form-control" placeholder="Nombre o código">
+              <div class="input-group-append">
+                <button class="btn btn-primary btn-agregar" type="submit"><i class="fas fa-search mr-1"></i>Agregar</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4">
+  <div class="producto-item d-flex justify-content-between align-items-center mb-3">
+    <div class="producto-info d-flex align-items-center">
+      <i class="fas fa-pills fa-2x me-3 text-primary"></i>
+      <div>
+        <strong>Paracetamol 500mg</strong><br>
+        <small>2 unidades</small>
+      </div>
+    </div>
+    <div>
+      <span>$40</span> &times; <span>2</span> = <strong>$80</strong>
+    </div>
+    <button class="btn btn-link text-danger"><i class="fas fa-trash"></i></button>
+  </div>
+
+  <div class="producto-item d-flex justify-content-between align-items-center mb-3">
+    <div class="producto-info d-flex align-items-center">
+      <i class="fas fa-pills fa-2x me-3 text-success"></i>
+      <div>
+        <strong>Ibuprofeno 200mg</strong><br>
+        <small>1 unidad</small>
+      </div>
+    </div>
+    <div>
+      <span>$60</span> &times; <span>1</span> = <strong>$60</strong>
+    </div>
+    <button class="btn btn-link text-danger"><i class="fas fa-trash"></i></button>
+  </div>
+
+  <div class="producto-item d-flex justify-content-between align-items-center mb-3">
+    <div class="producto-info d-flex align-items-center">
+      <i class="fas fa-pills fa-2x me-3 text-warning"></i>
+      <div>
+        <strong>Amoxicilina 500mg</strong><br>
+        <small>3 unidades</small>
+      </div>
+    </div>
+    <div>
+      <span>$50</span> &times; <span>3</span> = <strong>$150</strong>
+    </div>
+    <button class="btn btn-link text-danger"><i class="fas fa-trash"></i></button>
+  </div>
+
+  <div class="producto-item d-flex justify-content-between align-items-center mb-3">
+    <div class="producto-info d-flex align-items-center">
+      <i class="fas fa-pills fa-2x me-3 text-info"></i>
+      <div>
+        <strong>Loratadina 10mg</strong><br>
+        <small>2 unidades</small>
+      </div>
+    </div>
+    <div>
+      <span>$30</span> &times; <span>2</span> = <strong>$60</strong>
+    </div>
+    <button class="btn btn-link text-danger"><i class="fas fa-trash"></i></button>
+  </div>
+
+  <div class="producto-item d-flex justify-content-between align-items-center mb-3">
+    <div class="producto-info d-flex align-items-center">
+      <i class="fas fa-pills fa-2x me-3 text-secondary"></i>
+      <div>
+        <strong>Omeprazol 20mg</strong><br>
+        <small>1 unidad</small>
+      </div>
+    </div>
+    <div>
+      <span>$55</span> &times; <span>1</span> = <strong>$55</strong>
+    </div>
+    <button class="btn btn-link text-danger"><i class="fas fa-trash"></i></button>
+  </div>
+</div>
+
+
+          <div class="mt-4">
+            <h5>Resumen de venta</h5>
+            <div class="d-flex justify-content-between">
+              <strong>Total</strong>
+              <strong>$405</strong>
+            </div>
+          </div>
+
+          <div class="mt-4">
+            <button type="submit" class="btn btn-primary">Imprimir factura</button>
+          </div>
+        </form>
+
+      </div>
+    </section>
+  </div>
+
+</div>
+
+<!-- Scripts -->
+<script src="/AdminLTE-3.2.0/plugins/jquery/jquery.min.js"></script>
+<script src="/AdminLTE-3.2.0/plugins/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/AdminLTE-3.2.0/dist/js/adminlte.min.js"></script>
+</body>
+</html>

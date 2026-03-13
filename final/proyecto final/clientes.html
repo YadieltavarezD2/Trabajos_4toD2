@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Gestión de Clientes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- AdminLTE -->
+  <link rel="stylesheet" href="/AdminLTE-3.2.0/plugins/fontawesome-free/css/all.min.css" />
+  <link rel="stylesheet" href="/AdminLTE-3.2.0/dist/css/adminlte.min.css" />
+
+  <Link rel="stylesheet" href="/css.css">
+</head>
+<body class="hold-transition sidebar-mini">
+  <div class="wrapper">
+    <!-- Sidebar -->
+   <aside class="main-sidebar sidebar-dark-primary elevation-4" style="position: fixed; top: 0; bottom: 0; height: 100vh; overflow-y: auto; z-index: 1030;">
+  <a href="#" class="brand-link">
+    <span class="brand-text font-weight-light ml-2">Clinexix</span>
+  </a>
+  <div class="sidebar">
+    <nav class="mt-2">
+      <ul class="nav nav-pills nav-sidebar flex-column">
+        <li class="nav-item">
+          <a href="panel.html" class="nav-link">
+            <i class="nav-icon fas fa-tachometer-alt"></i>
+            <p>Panel</p>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="http://127.0.0.1:5500/registrar_venta.html" class="nav-link">
+            <i class="nav-icon fas fa-shopping-cart"></i>
+            <p>Ventas</p>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="http://127.0.0.1:5500/inventario.html" class="nav-link">
+            <i class="nav-icon fas fa-boxes"></i>
+            <p>Inventario</p>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="http://127.0.0.1:5500/pedidos.html" class="nav-link">
+            <i class="nav-icon fas fa-truck"></i>
+            <p>Pedidos</p>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a href="http://127.0.0.1:5500/clientes.html?" class="nav-link active">
+            <i class="nav-icon fas fa-users"></i>
+            <p>Clientes</p>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</aside>
+
+    <!-- Contenido -->
+<div class="content-wrapper">
+  <div class="clientes-header">
+<div>
+      <small>Clientes > Listado</small>
+      <h2>Gestión de clientes</h2>
+      <div class="tab-btns">
+        <button type="button" class="active">Todos</button>
+        <button type="button"><a href="clientes_activos.html">Activos</a></button>
+        <button type="button"><a href="clientes_inactivos.html">Inactivos</a></button>
+        <button type="button"><a href="clientes_deudores.html">Deudores</a></button>
+      </div>    
+    </div>
+    <button type="button" class="btn-nuevo" data-toggle="modal" data-target="#modalNuevoCliente">Nuevo cliente</button>
+  </div>
+
+  <h5 class="mt-4">Clientes recientes</h5>
+
+  <div class="cliente-item">
+    <div class="cliente-info">
+      <img src="https://i.pravatar.cc/100?img=1" alt="María López" />
+      <div>
+        <strong>María López</strong><br />
+        <small>Activo • Sin deuda</small>
+      </div>
+    </div>
+    <div class="acciones">
+      <i class="fas fa-eye"></i>
+      <i class="fas fa-pen" onclick="editarCliente('María López', 30, '809-123-4567')"></i>
+    </div>
+  </div>
+
+  <div class="cliente-item">
+    <div class="cliente-info">
+      <img src="https://i.pravatar.cc/100?img=2" alt="Juan Pérez" />
+      <div>
+        <strong>Juan Pérez</strong><br />
+        <small>Deudor • $200</small>
+      </div>
+    </div>
+    <div class="acciones">
+      <i class="fas fa-eye"></i>
+      <i class="fas fa-pen" onclick="editarCliente('Juan Pérez', 40, '809-555-9999')"></i>
+    </div>
+  </div>
+
+  <!-- Nuevos clientes añadidos -->
+  <div class="cliente-item">
+    <div class="cliente-info">
+      <img src="https://i.pravatar.cc/100?img=3" alt="Ana Martínez" />
+      <div>
+        <strong>Ana Martínez</strong><br />
+        <small>Activo • Sin deuda</small>
+      </div>
+    </div>
+    <div class="acciones">
+      <i class="fas fa-eye"></i>
+      <i class="fas fa-pen" onclick="editarCliente('Ana Martínez', 28, '809-888-1111')"></i>
+    </div>
+  </div>
+
+  <div class="cliente-item">
+    <div class="cliente-info">
+      <img src="https://i.pravatar.cc/100?img=4" alt="Carlos Gómez" />
+      <div>
+        <strong>Carlos Gómez</strong><br />
+        <small>Activo • Sin deuda</small>
+      </div>
+    </div>
+    <div class="acciones">
+      <i class="fas fa-eye"></i>
+      <i class="fas fa-pen" onclick="editarCliente('Carlos Gómez', 35, '809-777-2222')"></i>
+    </div>
+  </div>
+
+  <div class="cliente-item">
+    <div class="cliente-info">
+      <img src="https://i.pravatar.cc/100?img=5" alt="Luisa Fernández" />
+      <div>
+        <strong>Luisa Fernández</strong><br />
+        <small>Inactivo • Sin deuda</small>
+      </div>
+    </div>
+    <div class="acciones">
+      <i class="fas fa-eye"></i>
+      <i class="fas fa-pen" onclick="editarCliente('Luisa Fernández', 42, '809-666-3333')"></i>
+    </div>
+  </div>
+
+  <div class="cliente-item">
+    <div class="cliente-info">
+      <img src="https://i.pravatar.cc/100?img=6" alt="Pedro Ramírez" />
+      <div>
+        <strong>Pedro Ramírez</strong><br />
+        <small>Deudor • $150</small>
+      </div>
+    </div>
+    <div class="acciones">
+      <i class="fas fa-eye"></i>
+      <i class="fas fa-pen" onclick="editarCliente('Pedro Ramírez', 50, '809-999-4444')"></i>
+    </div>
+  </div>
+
+  <div class="cliente-item">
+    <div class="cliente-info">
+      <img src="https://i.pravatar.cc/100?img=7" alt="Sofía Díaz" />
+      <div>
+        <strong>Sofía Díaz</strong><br />
+        <small>Activo • Sin deuda</small>
+      </div>
+    </div>
+    <div class="acciones">
+      <i class="fas fa-eye"></i>
+      <i class="fas fa-pen" onclick="editarCliente('Sofía Díaz', 26, '809-321-0000')"></i>
+    </div>
+  </div>
+
+  <div class="cliente-item">
+    <div class="cliente-info">
+      <img src="https://i.pravatar.cc/100?img=8" alt="Diego Herrera" />
+      <div>
+        <strong>Diego Herrera</strong><br />
+        <small>Inactivo • Deudor • $75</small>
+      </div>
+    </div>
+    <div class="acciones">
+      <i class="fas fa-eye"></i>
+      <i class="fas fa-pen" onclick="editarCliente('Diego Herrera', 38, '809-654-7777')"></i>
+    </div>
+  </div>
+</div>
+
+  </div>
+
+  <!-- Modal NUEVO cliente -->
+  <div
+    class="modal fade"
+    id="modalNuevoCliente"
+    tabindex="-1"
+    role="dialog"
+    aria-labelledby="nuevoClienteLabel"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog" role="document">
+      <form class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Nuevo Cliente</h5>
+          <button type="button" class="close" data-dismiss="modal">
+            <span>&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <input type="text" class="form-control" placeholder="Nombre" required />
+          <input type="number" class="form-control" placeholder="Edad" required />
+          <input type="tel" class="form-control" placeholder="Teléfono" required />
+        </div>
+        <div class="modal-footer">
+          <button type="submit" class="btn btn-primary">Guardar</button>
+          <button type="button" class="btn btn-secondary" data-dismiss="modal">
+            Cancelar
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal EDITAR cliente -->
+  <div
+    class="modal fade"
+    id="modalEditarCliente"
+    tabindex="-1"
+    role="dialog"
+    aria-labelledby="editarClienteLabel"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog" role="document">
+      <form class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Editar Cliente</h5>
+          <button type="button" class="close" data-dismiss="modal">
+            <span>&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <input
+            type="text"
+            id="editNombre"
+            class="form-control"
+            placeholder="Nombre"
+          />
+          <input
+            type="number"
+            id="editEdad"
+            class="form-control"
+            placeholder="Edad"
+          />
+          <input
+            type="tel"
+            id="editTelefono"
+            class="form-control"
+            placeholder="Teléfono"
+          />
+        </div>
+        <div class="modal-footer">
+          <button type="submit" class="btn btn-primary">Guardar cambios</button>
+          <button type="button" class="btn btn-secondary" data-dismiss="modal">
+            Cancelar
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="/AdminLTE-3.2.0/plugins/jquery/jquery.min.js"></script>
+  <script src="/AdminLTE-3.2.0/plugins/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="/AdminLTE-3.2.0/dist/js/adminlte.min.js"></script>
+
+  <script>
+    function editarCliente(nombre, edad, telefono) {
+      document.getElementById('editNombre').value = nombre;
+      document.getElementById('editEdad').value = edad;
+      document.getElementById('editTelefono').value = telefono;
+      $('#modalEditarCliente').modal('show');
+    }
+  </script>
+</body>
+</html>

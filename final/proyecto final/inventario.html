@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Inventario</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ 
+  <link rel="stylesheet" href="/AdminLTE-3.2.0/dist/css/adminlte.min.css" />
+
+  <link rel="stylesheet" href="/AdminLTE-3.2.0/plugins/fontawesome-free/css/all.min.css" />
+
+  <link rel="stylesheet" href="css.css" />
+</head>
+<body class="hold-transition sidebar-mini">
+  <div class="wrapper">
+
+    <!-- Sidebar la barra-->
+    <aside class="main-sidebar sidebar-dark-primary elevation-4" style="position: fixed; top: 0; bottom: 0; height: 100vh; overflow-y: auto; z-index: 1030;">
+      <a href="#" class="brand-link">
+        <span class="brand-text font-weight-light ml-2">Clinexix</span>
+      </a>
+      <div class="sidebar">
+        <nav class="mt-2">
+          <ul class="nav nav-pills nav-sidebar flex-column">
+            <li class="nav-item">
+              <a href="panel.html" class="nav-link">
+                <i class="nav-icon fas fa-tachometer-alt"></i><p>Panel</p>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="registrar_venta.html" class="nav-link">
+                <i class="nav-icon fas fa-shopping-cart"></i><p>Ventas</p>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="inventario.html" class="nav-link active">
+                <i class="nav-icon fas fa-boxes"></i><p>Inventario</p>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="pedidos.html" class="nav-link">
+                <i class="nav-icon fas fa-truck"></i><p>Pedidos</p>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="clientes.html" class="nav-link">
+                <i class="nav-icon fas fa-users"></i><p>Clientes</p>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </aside>
+
+    <!-- Contenido -->
+    <div class="content-wrapper" style="margin-left: 250px; padding: 1.5rem;">
+      <div class="clientes-header">
+        <h2>Inventario</h2>
+        <button class="btn-nuevo" data-toggle="modal" data-target="#modalInventario">
+          <i class="fas fa-plus"></i> Nuevo producto
+        </button>
+      </div>
+
+      <!-- Input de búsqueda -->
+      <div class="form-group mt-3 mb-4" style="max-width: 400px;">
+        <input
+          type="text"
+          id="buscar-producto"
+          class="form-control"
+          placeholder="Buscar producto por nombre..."
+        />
+      </div>
+
+      <!-- Lista de productos -->
+      <div id="lista-productos">
+        <div class="producto-item">
+          <div class="producto-info">
+            <i class="fas fa-capsules fa-2x mr-2 text-primary"></i>
+            <div>
+              <strong class="nombre">Paracetamol 500mg</strong><br />
+              <small class="stock">Stock: 40 unidades</small><br />
+              <small class="lab">Laboratorio: MK</small><br />
+              <small class="precio">Precio: $25.00</small><br />
+              <small class="receta">Requiere receta: No</small>
+            </div>
+          </div>
+          <div class="acciones">
+            <i
+              class="fas fa-edit text-primary editar-producto"
+              data-toggle="modal"
+              data-target="#modalEditarProducto"
+            ></i>
+          </div>
+        </div>
+
+        <div class="producto-item">
+          <div class="producto-info">
+            <i class="fas fa-capsules fa-2x mr-2 text-success"></i>
+            <div>
+              <strong class="nombre">Ibuprofeno 400mg</strong><br />
+              <small class="stock">Stock: 25 unidades</small><br />
+              <small class="lab">Laboratorio: Bayer</small><br />
+              <small class="precio">Precio: $30.00</small><br />
+              <small class="receta">Requiere receta: No</small>
+            </div>
+          </div>
+          <div class="acciones">
+            <i
+              class="fas fa-edit text-primary editar-producto"
+              data-toggle="modal"
+              data-target="#modalEditarProducto"
+            ></i>
+          </div>
+        </div>
+
+        <div class="producto-item">
+          <div class="producto-info">
+            <i class="fas fa-syringe fa-2x mr-2 text-danger"></i>
+            <div>
+              <strong class="nombre">Insulina 100UI</strong><br />
+              <small class="stock">Stock: 10 unidades</small><br />
+              <small class="lab">Laboratorio: Novo Nordisk</small><br />
+              <small class="precio">Precio: $230.00</small><br />
+              <small class="receta">Requiere receta: Sí</small>
+            </div>
+          </div>
+          <div class="acciones">
+            <i
+              class="fas fa-edit text-primary editar-producto"
+              data-toggle="modal"
+              data-target="#modalEditarProducto"
+            ></i>
+          </div>
+        </div>
+
+        <div class="producto-item">
+          <div class="producto-info">
+            <i class="fas fa-tablets fa-2x mr-2 text-warning"></i>
+            <div>
+              <strong class="nombre">Omeprazol 20mg</strong><br />
+              <small class="stock">Stock: 50 unidades</small><br />
+              <small class="lab">Laboratorio: Sandoz</small><br />
+              <small class="precio">Precio: $15.00</small><br />
+              <small class="receta">Requiere receta: No</small>
+            </div>
+          </div>
+          <div class="acciones">
+            <i
+              class="fas fa-edit text-primary editar-producto"
+              data-toggle="modal"
+              data-target="#modalEditarProducto"
+            ></i>
+          </div>
+        </div>
+
+        <div class="producto-item">
+          <div class="producto-info">
+            <i class="fas fa-pills fa-2x mr-2 text-info"></i>
+            <div>
+              <strong class="nombre">Amoxicilina 500mg</strong><br />
+              <small class="stock">Stock: 18 unidades</small><br />
+              <small class="lab">Laboratorio: Pfizer</small><br />
+              <small class="precio">Precio: $45.00</small><br />
+              <small class="receta">Requiere receta: Sí</small>
+            </div>
+          </div>
+          <div class="acciones">
+            <i
+              class="fas fa-edit text-primary editar-producto"
+              data-toggle="modal"
+              data-target="#modalEditarProducto"
+            ></i>
+          </div>
+        </div>
+
+        <div class="producto-item">
+          <div class="producto-info">
+            <i class="fas fa-capsules fa-2x mr-2 text-secondary"></i>
+            <div>
+              <strong class="nombre">Loratadina 10mg</strong><br />
+              <small class="stock">Stock: 60 unidades</small><br />
+              <small class="lab">Laboratorio: Medley</small><br />
+              <small class="precio">Precio: $12.00</small><br />
+              <small class="receta">Requiere receta: No</small>
+            </div>
+          </div>
+          <div class="acciones">
+            <i
+              class="fas fa-edit text-primary editar-producto"
+              data-toggle="modal"
+              data-target="#modalEditarProducto"
+            ></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- MODAL -->
+      <div
+        class="modal fade"
+        id="modalEditarProducto"
+        tabindex="-1"
+        role="dialog"
+        aria-labelledby="modalEditarProductoLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog" role="document">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title">Editar Producto</h5>
+              <button type="button" class="close" data-dismiss="modal" aria-label="Cerrar">
+                <span aria-hidden="true">&times;</span>
+              </button>
+            </div>
+            <div class="modal-body">
+              <form id="form-editar-producto">
+                <div class="form-group">
+                  <label>Nombre</label>
+                  <input type="text" class="form-control" id="producto-nombre" />
+                </div>
+                <div class="form-group">
+                  <label>Stock</label>
+                  <input type="text" class="form-control" id="producto-stock" />
+                </div>
+                <div class="form-group">
+                  <label>Laboratorio</label>
+                  <input type="text" class="form-control" id="producto-lab" />
+                </div>
+                <div class="form-group">
+                  <label>Precio</label>
+                  <input type="text" class="form-control" id="producto-precio" />
+                </div>
+                <div class="form-group">
+                  <label>Requiere receta</label>
+                  <select class="form-control" id="producto-receta">
+                    <option>No</option>
+                    <option>Sí</option>
+                  </select>
+                </div>
+              </form>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-primary" id="guardar-producto">Guardar cambios</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal para nuevo producto -->
+  <div class="modal fade" id="modalInventario" tabindex="-1" role="dialog">
+    <div class="modal-dialog" role="document">
+      <form class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title">Nuevo producto</h5>
+          <button type="button" class="close text-white" data-dismiss="modal">
+            <span>&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <div class="form-group">
+            <label>Nombre</label>
+            <input type="text" class="form-control" id="nuevo-nombre" required />
+          </div>
+          <div class="form-group">
+            <label>Stock</label>
+            <input type="number" class="form-control" id="nuevo-stock" required />
+          </div>
+          <div class="form-group">
+            <label>Laboratorio</label>
+            <input type="text" class="form-control" id="nuevo-lab" required />
+          </div>
+          <div class="form-group">
+            <label>Precio</label>
+            <input type="number" step="0.01" class="form-control" id="nuevo-precio" required />
+          </div>
+          <div class="form-group">
+            <label>Requiere receta</label>
+            <select class="form-control" id="nuevo-receta" required>
+              <option>No</option>
+              <option>Sí</option>
+            </select>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="submit" class="btn btn-primary">Agregar producto</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/admin-lte@3.2/dist/js/adminlte.min.js"></script>
+
+  <script>
+    // Filtrado por búsqueda
+    $('#buscar-producto').on('input', function () {
+      const query = $(this).val().toLowerCase();
+      $('#lista-productos .producto-item').each(function () {
+        const nombre = $(this).find('.nombre').text().toLowerCase();
+        if (nombre.includes(query)) {
+          $(this).show();
+        } else {
+          $(this).hide();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
+

@@ -1,0 +1,191 @@
+.card-resumen {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    background: #f4f6f9;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  }
+  .card-resumen i {
+    font-size: 2rem;
+    margin-right: 1rem;
+    color: #007bff;
+  }
+  .tabla-alertas td {
+    vertical-align: middle;
+  }
+
+
+    body {
+      background-color: #fff;
+    }
+
+    .content-wrapper {
+      margin-left: 250px;
+      padding: 2rem;
+    }
+
+    .main-sidebar {
+      background-color: #007bff !important; /* AZUL */
+    }
+
+    /* Hover sidebar */
+    .main-sidebar .nav-link {
+      color: white !important;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    .main-sidebar .nav-link:hover {
+      background-color: #0056b3 !important; /* Azul más oscuro */
+      color: #e0e0e0 !important;
+    }
+
+    /* Link activo */
+    .nav-link.active {
+      background-color: #e0e0e0 !important;
+      color: black !important;
+    }
+
+    .nav-sidebar .nav-link i {
+      margin-right: 8px;
+    }
+
+    .clientes-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .clientes-header h2 {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .tab-btns {
+      display: flex;
+      gap: 1rem;
+      margin: 1rem 0;
+    }
+
+    .tab-btns button {
+      border: none;
+      background: none;
+      font-weight: bold;
+      border-bottom: 2px solid transparent;
+      cursor: pointer;
+      transition: border-color 0.3s, color 0.3s;
+    }
+
+    .tab-btns button:hover {
+      border-bottom: 2px solid #007bff;
+      color: #007bff;
+    }
+
+    .tab-btns .active {
+      border-color: black;
+      color: black;
+    }
+
+    .cliente-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .cliente-info {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .cliente-info img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+    }
+
+    .btn-nuevo {
+      background-color: #2f54eb;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .btn-nuevo:hover {
+      background-color: #1a3dbf;
+    }
+
+    .modal input {
+      margin-bottom: 10px;
+    }
+
+    .acciones i {
+      margin-left: 10px;
+      cursor: pointer;
+    }
+
+/*pedidos*/
+  
+    .content-wrapper {
+      margin-left: 250px; /* ancho de la sidebar */
+      padding: 20px;
+      width: calc(100% - 250px);
+    }
+
+    .main-sidebar {
+      width: 250px;
+    }
+
+
+    /*registrar v*/
+  
+    .form-control::placeholder {
+      color: #aaa;
+    }
+    .producto-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.75rem 0;
+      border-bottom: 1px solid #ddd;
+    }
+    .producto-info {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .producto-info img {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+    }
+    .btn-agregar {
+      margin-left: 10px;
+    }
+  
+    /*css de pedido*/
+    .nav-tabs .nav-link {
+  color: #495057;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-tabs .nav-link:hover {
+  background-color: #007bff20; /* Azul muy suave de fondo */
+  color: #007bff;
+  border-radius: 0.25rem;
+}
+
+    .content-container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    #formPedido .btn-success {
+      height: 100%;
+    }

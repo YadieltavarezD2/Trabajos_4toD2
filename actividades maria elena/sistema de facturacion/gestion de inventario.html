@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos</title>
+    <link rel="stylesheet" href="style4.css">
+</head>
+    <div class="container">
+
+        <div class="sidebar">
+        <ul>
+            <li><a href="http://127.0.0.1:5500/sistema%20de%20facturacion/generar%20factura.html">generar factura</a></li>
+            <li><a href="http://127.0.0.1:5500/sistema%20de%20facturacion/gestion%20de%20inventario.html">gestion de inventario</a></li>
+            <li><a href="http://127.0.0.1:5500/sistema%20de%20facturacion/historial%20de%20ventas.html">historial de ventas</a></li>
+            <li><a href="http://127.0.0.1:5500/sistema%20de%20facturacion/editar%20factura.html">editar factura</a></li>
+            <li><a href="http://127.0.0.1:5500/sistema%20de%20facturacion/inicio.html">salir</a></li>
+        </ul>
+    </div>
+    <div class="main-content">
+        <h2>Gestión de Inventario</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Producto</th>
+                    <th>Stock</th>
+                    <th>Precio</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>01</td>
+                    <td>blusa</td>
+                    <td>20</td>
+                    <td>$50.00</td>
+                </tr>
+            
+                <tr>
+                    <td>02</td>
+                    <td>gorra</td>
+                    <td>10</td>
+                    <td>$20.00</td>
+                </tr>
+            </tbody>
+        </table>
+        <form>
+            <label for="nuevo_producto">Nuevo Producto:</label>
+            <input type="text" id="nuevo_producto" placeholder="Nombre del producto">
+
+            <label for="nuevo_stock">Stock:</label>
+            <input type="number" id="nuevo_stock" placeholder="Cantidad de stock">
+
+            <button class="btn-primary">Agregar Producto</button>
+        </form>
+    </div>
+</div>
+</body>
+</html>

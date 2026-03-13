@@ -1,0 +1,287 @@
+@keyframes slideIn
+{
+    from{
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+    to
+    {
+        transform: translateX(0%);
+        opacity: 1;
+    }
+}
+
+@keyframes fade-in
+{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }
+}
+body
+{
+    margin: 0%;
+    padding: 0%;
+    background-color:#eaebec ;
+}
+nav
+{
+    padding: 51px;
+    margin-top: 0%;
+    width: 20%;
+    background-color: #FFFFFF;
+    text-align: center;
+    height: 100%;
+    position: fixed;
+    box-shadow: 4px 0px 10px rgba(0, 0, 0, 0.1);
+}
+nav h1
+{
+    margin-bottom: 100px;
+}
+
+nav ul
+{
+    margin-bottom: 50%;
+}
+ul
+{
+    list-style: none;
+    padding: 0%;
+    margin: 0%;
+    width: 100%;
+}
+
+li a
+{
+    display: block;
+    width: 100%;
+    background-color:#FFFFFF;
+    text-decoration: none;
+    color: black;
+    padding: 5%;
+    text-align: left;
+
+}
+
+li a:hover
+{
+    background-color: #46a0ef;
+    color: #ffffff;
+
+}
+main {
+    margin-left: 33%; 
+    padding: 20px;
+}
+#inicio {
+    display: flex;
+    align-items: center; 
+    justify-content: space-between; 
+    height: 100vh;
+}
+
+#inicio h1 {
+    font-size: 100px;
+    margin: 0;
+    animation: slideIn 4s ease-out;
+    color:#ffffff;
+}
+
+#inicio p {
+    font-size: 20px;
+    color: #555;
+    animation: slideIn 4s ease-out;
+}
+
+#inicio img {
+    width: 300px; 
+    height: auto;
+    border-radius: 10px; 
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);
+    margin-right: 10px;
+    animation: slideIn 2s ease-out;
+}
+#inicio
+{
+    background-color: #46a0ef;
+    margin-bottom: 0%;
+    border-radius: 20px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+#inicio button
+{
+    padding: 10px 20px;
+    width: 200px;
+    background-color: #ffffff; 
+    color: rgb(0, 94, 255);
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    position:relative;
+    top: 200px;
+    right: 240px;
+    padding-left: 50px;
+    padding-right: 50px;
+    animation:fade-in 4s;
+}
+
+#inicio button:hover
+{
+    color: #ffffff;
+    background-color: #3b88cc;
+}
+
+#sobre_mi
+{
+    background-color:#F4F7FB ;
+    margin: 0%;
+    border-radius: 20px;
+    padding: 70px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);
+
+}
+
+#sobre_mi h1
+{
+    color:#333333;
+    text-align: center;
+}
+
+#proyectos
+{
+    background-color: #4aabff;
+    border-radius: 20px;
+}
+#proyectos h1
+{
+    font-size: 50px;
+    color: #FFFFFF;
+}
+.div_container
+{
+    display: flex;
+    justify-content: center;
+}
+
+
+.proyecto_1,.proyecto_2
+{
+    width: 300px;
+    text-align: center;
+}
+
+.proyecto_1,.proyecto_2 h2
+{
+    color: #FFFFFF;
+}
+
+.proyecto_1 a,.proyecto_2 a
+{
+    color: #ffffff;
+    text-decoration: none;
+}
+
+a:hover
+{
+    color: yellow;
+}
+
+
+.proyecto_2
+{
+    margin-left: 100px;
+}
+
+#proyectos img
+{
+    border-radius: 20px;
+}
+
+#habilidades
+{
+    background-color:#F4F7FB ;
+    margin: 0%;
+    border-radius: 20px;;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);
+    padding: 10px;
+}
+
+.html,.css
+{
+    width: 300px;
+    border: 2px solid black;
+    border-radius: 20px;
+}
+
+.html ,.css 
+{
+    text-align: center;
+}
+ .css:hover
+{
+    background-color: #4ae7ff;
+    color: #FFFFFF;
+    transform:scale(1.1);
+}
+
+.html:hover
+{
+    background-color: #ffc64a;
+    color: #FFFFFF;
+    transform:scale(1.1);
+}
+
+.css{
+    margin-left: 20px;
+}
+
+#contactame
+{
+    background-color:#F4F7FB ;
+    margin: 0%;
+    border-radius: 20px;;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);   
+}
+
+#contactame h1{
+text-align: center;
+font-size: 50px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+    text-align: center;
+    margin-left: 100px;
+}
+label {
+    font-size: 1rem;
+    margin-bottom: 8px;
+    color: #555;
+}
+input, textarea {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+.enviar{
+    padding: 12px;
+    background-color: #a1a1a1;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+
+.enviar:hover {
+    background-color: #00c8ff;
+}

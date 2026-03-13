@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Fitness Admin Panel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="plugins/fontawesome-free/css/all.min.css">
+  <link rel="stylesheet" href="dist/css/adminlte.min.css">
+  <link rel="stylesheet" href="plugins/bootstrap/css/bootstrap.min.css">
+</head>
+<body class="hold-transition sidebar-mini">
+<div class="wrapper">
+
+
+  <nav class="main-header navbar navbar-expand navbar-white navbar-light">
+    <ul class="navbar-nav ml-auto">
+      <li class="nav-item">
+        <img src="/dist/img/Captura de pantalla 2025-05-06 123002.png" class="img-circle elevation-2" alt="User Image" style="width:30px;">
+        <span class="ml-2">Entrenador yadiel</span>
+        <span class="ml-4" id="fechaHora"></span>
+      </li>
+    </ul>
+  </nav>
+
+
+  <aside class="main-sidebar sidebar-dark-primary elevation-4">
+    <a href="#" class="brand-link">
+      <span class="brand-text font-weight-light">GYM Admin</span>
+    </a>
+    <div class="sidebar">
+      <nav>
+        <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview">
+          <li class="nav-item">
+            <a href="#" class="nav-link" data-toggle="modal" data-target="#modalRegistroUsuario">
+              <i class="nav-icon fas fa-user-plus"></i>
+              <p>Registrar Usuario</p>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link" data-toggle="modal" data-target="#modalDatos">
+              <i class="nav-icon fas fa-dumbbell"></i>
+              <p>Registrar Rutina</p>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link" data-toggle="modal" data-target="#modalContacto">
+              <i class="nav-icon fas fa-envelope"></i>
+              <p>Contacto</p>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </aside>
+
+  <div class="content-wrapper p-4">
+    <section class="content">
+      <div class="container-fluid">
+        <h3>Resumen del Gimnasio</h3>
+        <div class="row">
+          <div class="col-md-6 mb-4">
+            <canvas id="graficoUsuarios"></canvas>
+          </div>
+          <div class="col-md-6 mb-4">
+            <canvas id="graficoPeso"></canvas>
+          </div>
+          <div class="col-md-6 mb-4">
+            <canvas id="graficoCalorias"></canvas>
+          </div>
+          <div class="col-md-6 mb-4">
+            <canvas id="graficoRadar"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="modal fade" id="modalRegistroUsuario" tabindex="-1" role="dialog">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header"><h5>Registro de Usuario</h5></div>
+        <div class="modal-body">
+          <form>
+            <div class="form-group">
+              <label>Nombre</label>
+              <input type="text" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label>Correo</label>
+              <input type="email" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label>Edad</label>
+              <input type="number" class="form-control" required>
+            </div>
+            <button type="submit" class="btn btn-success">Registrar</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalDatos" tabindex="-1" role="dialog">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header"><h5>Registrar Rutina</h5></div>
+        <div class="modal-body">
+          <form>
+            <div class="form-group">
+              <label>Nombre de Rutina</label>
+              <input type="text" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label>Días por semana</label>
+              <input type="number" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label>Objetivo</label>
+              <select class="form-control" required>
+                <option>Fuerza</option>
+                <option>Cardio</option>
+                <option>Pérdida de peso</option>
+                <option>Ganancia muscular</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary">Guardar</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalContacto" tabindex="-1" role="dialog">
+    <div class="modal-dialog" role="document">
+      <div class="modal-content">
+        <div class="modal-header"><h5>Contacto</h5></div>
+        <div class="modal-body">
+          <form>
+            <div class="form-group">
+              <label>Nombre</label>
+              <input type="text" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label>Mensaje</label>
+              <textarea class="form-control" rows="3" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-info">Enviar</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+
+<script src="plugins/jquery/jquery.min.js"></script>
+<script src="plugins/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="dist/js/adminlte.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="/codigo.js"></script>
+</body>
+</html>
